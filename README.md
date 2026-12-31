@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Jan Shaik 👋
 
-<!--
-**Jan232000/Jan232000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Product Development Analyst | PLM & Business Analysis
 
-Here are some ideas to get you started:
+📍 Syracuse, New York, USA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I work in HVAC product development with a focus on engineering
+data, manufacturing processes and product lifecycle management.
+
+I'm developing practical experience with PTC Windchill and
+exploring how business analysis and data analytics can improve
+engineering and manufacturing processes.
+
+## 🔧 Technical Focus
+
+| Domain | Tools & Concepts |
+|---|---|
+| Product Lifecycle Management | PTC Windchill, PDMLink |
+| Engineering Change Management | ECR, ECN, Change Workflows |
+| Product Data Management | BOM, WTPart, Where Used |
+| Business Analysis | Requirements, Process Mapping |
+| Data Analytics | Excel, SQL, Power BI |
+| Manufacturing | HVAC, VRF, Ductless Systems |
+
+## 🚀 Portfolio Projects
+
+Currently building independent projects using synthetic data.
+
+- Engineering Change Management Dashboard
+- BOM Change Impact Analyzer
+- HVAC Product Performance Analytics
+- Engineering Inventory Automation
+- PLM Requirements and UAT Case Study
+
+## 📚 Currently Learning
+
+- Windchill functional analysis
+- PLM and ERP integration
+- SIT, UAT and defect management
+- Business process optimization
+- Manufacturing data analytics
+
+## 🤝 Let's Connect
+
+[LinkedIn](https://www.linkedin.com/in/jan-shaik-995bab340/)
